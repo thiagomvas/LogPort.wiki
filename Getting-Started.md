@@ -41,7 +41,7 @@ docker run -d \
   -e LOGPORT_POSTGRES_DATABASE=logport \
   -e LOGPORT_POSTGRES_USERNAME=logport_user \
   -e LOGPORT_POSTGRES_PASSWORD=change_me \
-  logport/general:latest
+  thiagomvas/logport:latest
 ```
 
 ### Docker Compose (Recommended)
@@ -71,7 +71,7 @@ services:
       - "com.logport.monitor=true"
 
   logport:
-    image: logport/general:latest
+    image: thiagomvas/logport:latest
     container_name: logport-agent
     environment:
       LOGPORT_POSTGRES_HOST: postgres

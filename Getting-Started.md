@@ -79,7 +79,7 @@ services:
       LOGPORT_POSTGRES_DATABASE: logport
       LOGPORT_POSTGRES_USERNAME: postgres
       LOGPORT_POSTGRES_PASSWORD: postgres
-      LOGPORT_USE_DOCKER=true
+      LOGPORT_USE_DOCKER: true
     depends_on:
       postgres:
         condition: service_healthy

@@ -88,6 +88,7 @@ services:
     ports:
       - "8080:8080"
     volumes:
+      - ./conf:/conf
       - /var/run/docker.sock:/var/run/docker.sock
     user: root
 

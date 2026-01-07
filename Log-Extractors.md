@@ -48,7 +48,7 @@ TimestampProperty | Name of the JSON property containing the timestamp
 LevelProperty | Name of the JSON property containing the log level
 MessageProperty | Name of the JSON property containing the log message
 
-> [!INFO]
+> [!NOTE]
 > JSON Extractors only work if the json object is contained in a single line. If it contains line breaks it will not work.
 
 ### Example

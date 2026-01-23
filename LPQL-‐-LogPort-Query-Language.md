@@ -10,13 +10,13 @@ serviceName, level, message, hostname, environment, spanId, traceId, metadata, t
 
 | Operator   | Description                                      | Example                           |
 |------------|--------------------------------------------------|-----------------------------------|
-| =          | Equal                                           | level = error                     |
+| =          | Equal (CASE SENSITIVE)                             | level = error                     |
 | !=         | Not equal                                       | environment != production         |
 | >          | Greater than (numeric or timestamp)            | timestamp > "2026-01-20T00:00:00"|
 | <          | Less than (numeric or timestamp)               | timestamp < "2026-01-23T23:59:59"|
 | >=         | Greater or equal                               | timestamp >= "2026-01-22"        |
 | <=         | Less or equal                                  | timestamp <= "2026-01-22"        |
-| contains   | Checks if a string contains the value          | message contains "failed login"  |
+| contains   | Checks if a string contains the value (CASE INSENSITIVE)        | message contains "failed login"  |
 
 > Values can be unquoted (single word) or quoted for multi-word strings:
 > ```

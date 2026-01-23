@@ -46,5 +46,12 @@ using (LogContext.Push("RequestId", requestId))
 ## Enriching via ILogEnricher implementations
 Use the `LogPortConfigClient.UseEnricher` extension method. It takes any `ILogEnricher` and registers it into the client when it is constructed. Do keep in mind there is no protection on duplicate enrichers to allow for reusability.
 ```cs
+var config = new LogPortClientConfig
+{
+    AgentUrl = "ws://localhost:8080",
+    ServiceName = "MyService"
+};
 
+config.UseEnricher(new MyEnricher());
+```
 
